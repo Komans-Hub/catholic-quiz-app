@@ -1,0 +1,122 @@
+[
+  {
+    "id": "Q-001",
+    "category": "catholic",
+    "topic": "Marian Dogmas",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Which ecumenical council formally affirmed Mary as Theotokos?",
+    "options": ["A. Council of Trent", "B. Council of Ephesus", "C. First Vatican Council", "D. Council of Chalcedon"],
+    "answer": "B",
+    "explanation": "The Council of Ephesus in 431 AD affirmed Mary as Theotokos, meaning Mother of God.",
+    "hot": true
+  },
+  {
+    "id": "Q-002",
+    "category": "catholic",
+    "topic": "Sacraments",
+    "difficulty": "Hard",
+    "type": "direct",
+    "question": "What is the theological term for the change of bread and wine into the Body and Blood of Christ during the Eucharist?",
+    "options": null,
+    "answer": "Transubstantiation",
+    "explanation": "The Catholic Church teaches that the substance changes while the appearances remain.",
+    "hot": true
+  },
+  {
+    "id": "Q-003",
+    "category": "youth",
+    "topic": "African Affairs",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "The African Union headquarters is located in which city?",
+    "options": ["A. Lagos", "B. Cairo", "C. Addis Ababa", "D. Nairobi"],
+    "answer": "C",
+    "explanation": "The African Union headquarters is based in Addis Ababa, Ethiopia.",
+    "hot": false
+  },
+  {
+    "id": "Q-004",
+    "category": "general",
+    "topic": "Science & Technology",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Which physicist formulated the uncertainty principle?",
+    "options": ["A. Max Planck", "B. Werner Heisenberg", "C. Erwin Schrödinger", "D. Niels Bohr"],
+    "answer": "B",
+    "explanation": "Heisenberg introduced the uncertainty principle in quantum mechanics.",
+    "hot": false
+  },
+  {
+    "id": "Q-005",
+    "category": "catholic",
+    "topic": "The Bible & Scripture",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Who said 'I know that my Redeemer lives'?",
+    "options": ["A. David", "B. Isaiah", "C. Job", "D. Jeremiah"],
+    "answer": "C",
+    "explanation": "The statement appears in Job 19:25.",
+    "hot": true
+  },
+  {
+    "id": "Q-006",
+    "category": "catholic",
+    "topic": "Saints & Canonisation",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Which Church Father is associated with the phrase 'Our hearts are restless until they rest in You'?",
+    "options": ["A. St. Jerome", "B. St. Augustine", "C. St. Athanasius", "D. St. Basil the Great"],
+    "answer": "B",
+    "explanation": "The quote comes from the opening of Augustine's Confessions.",
+    "hot": false
+  },
+  {
+    "id": "Q-007",
+    "category": "youth",
+    "topic": "Technology & AI",
+    "difficulty": "Medium",
+    "type": "direct",
+    "question": "What does the acronym AI stand for?",
+    "options": null,
+    "answer": "Artificial Intelligence",
+    "explanation": "AI refers to systems capable of performing tasks requiring human intelligence.",
+    "hot": false
+  },
+  {
+    "id": "Q-008",
+    "category": "general",
+    "topic": "World History",
+    "difficulty": "Hard",
+    "type": "direct",
+    "question": "Arrange: French Revolution, American Civil War, World War I, Industrial Revolution.",
+    "options": null,
+    "answer": "Industrial Revolution, French Revolution, American Civil War, World War I",
+    "explanation": "The sequence follows the historical timeline from 18th to 20th century.",
+    "hot": false
+  },
+  {
+    "id": "Q-009",
+    "category": "catholic",
+    "topic": "Liturgy & Worship",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "What liturgical color is traditionally used on Gaudete Sunday?",
+    "options": ["A. White", "B. Purple", "C. Rose", "D. Green"],
+    "answer": "C",
+    "explanation": "Rose vestments symbolize joy during the penitential season of Advent.",
+    "hot": true
+  },
+  {
+    "id": "Q-010",
+    "category": "general",
+    "topic": "Geography & Countries",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Which river is the longest in Africa?",
+    "options": ["A. Congo River", "B. Niger River", "C. Zambezi River", "D. Nile River"],
+    "answer": "D",
+    "explanation": "The Nile River is generally recognized as the longest river in Africa.",
+    "hot": false
+  }
+]
