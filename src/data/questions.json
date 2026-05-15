@@ -118,5 +118,1105 @@
     "answer": "D",
     "explanation": "The Nile River is generally recognized as the longest river in Africa.",
     "hot": false
+  },
+    {
+        "id": "Q-011",
+        "category": "youth",
+        "topic": "Sports & Athletics",
+        "difficulty": "Medium",
+        "type": "mcq",
+        "question": "Which country won the FIFA World Cup in 2018?",
+        "options": ["A. Brazil", "B. Germany", "C. France", "D. Argentina"],
+        "answer": "C",
+        "explanation": "France won the 2018 FIFA World Cup held in Russia.",
+        "hot": false
+    },
+    {
+        "id": "Q-012",
+        "category": "general",
+        "topic": "Literature & Arts",
+        "difficulty": "Hard",
+        "type": "direct",
+        "question": "Who wrote the novel 'One Hundred Years of Solitude'?",
+        "options": null,
+        "answer": "Gabriel García Márquez",
+        "explanation": "'One Hundred Years of Solitude' is a landmark novel by Colombian author Gabriel García Márquez.",
+        "hot": false
+    },
+    {
+        "id": "Q-013",
+        "category": "catholic",
+        "topic": "Church History",
+        "difficulty": "Hard",
+        "type": "mcq",
+        "question": "Who was the first pope to resign voluntarily?",
+        "options": ["A. Pope Benedict IX", "B. Pope Celestine V", "C. Pope Gregory XII", "D. Pope Martin V"],
+        "answer": "B",
+        "explanation": "Pope Celestine V resigned in 1294, making him the first pope to do so voluntarily.",
+        "hot": true
+    },
+    {
+        "id": "Q-014",
+        "category": "youth",
+        "topic": "Music & Pop Culture",
+        "difficulty": "Easy",
+        "type": "mcq",
+        "question": "Which artist released the album 'Future Nostalgia' in 2020?",
+        "options": ["A. Dua Lipa", "B. Taylor Swift", "C. Ariana Grande", "D. Billie Eilish"],
+        "answer": "A",
+        "explanation": "Dua Lipa released 'Future Nostalgia' in 2020, which received critical acclaim and commercial success.",
+        "hot": false
+    },
+    {
+        "id": "Q-015",
+        "category": "general",
+        "topic": "Economics & Finance",
+        "difficulty": "Medium",
+        "type": "direct",
+        "question": "What does GDP stand for in economics?",
+        "options": null,
+        "answer": "Gross Domestic Product",
+        "explanation": "GDP is a measure of the economic performance of a country, representing the total value of goods and services produced.",
+        "hot": false
+    },
+    {
+        "id": "Q-016",
+        "category": "catholic",
+        "topic": "Papal Encyclicals",
+        "difficulty": "Hard",
+        "type": "mcq",
+        "question": "Which pope issued the encyclical 'Laudato Si'?",
+        "options": ["A. Pope Benedict XVI", "B. Pope Francis", "C. Pope John Paul II", "D. Pope Pius XII"],
+        "answer": "B",
+        "explanation": "'Laudato Si' is an encyclical on the environment and human ecology issued by Pope Francis in 2015.",
+        "hot": true
+    },
+      {
+    "id": "Q-017",
+    "category": "Catholic Doctrine, Bible & Marian Dogma",
+    "subcategory": "Liturgy",
+    "difficulty": "Medium",
+    "type": "Multiple Choice",
+    "question": "What color vestments are commonly worn during Ordinary Time?",
+    "options": [
+      "Purple",
+      "White",
+      "Green",
+      "Red"
+    ],
+    "answer": "Green",
+    "explanation": "Green is the liturgical color used during Ordinary Time.",
+    "source": "Catholic Liturgy"
+  },
+    {
+    "id": "Q-018",
+    "category": "Social, Educational & General Knowledge",
+    "subcategory": "History",
+    "difficulty": "Medium",
+    "type": "Multiple Choice",
+    "question": "Who was the first President of the United States?",
+    "options": [
+      "Thomas Jefferson",
+      "George Washington",
+      "Abraham Lincoln",
+      "John Adams"
+    ],
+    "answer": "George Washington",
+    "explanation": "George Washington served as the first U.S. President from 1789 to 1797.",
+    "source": "History"
+  },
+    {
+    "id": "Q-019",
+    "category": "Catholic Doctrine, Bible & Marian Dogma",
+    "subcategory": "Saints",
+    "difficulty": "Medium",
+    "type": "Multiple Choice",
+    "question": "Who is the patron saint of Ireland?",
+    "options": [
+      "St. Benedict",
+      "St. Patrick",
+      "St. Francis",
+      "St. Dominic"
+    ],
+    "answer": "St. Patrick",
+    "explanation": "St. Patrick is recognized as the patron saint of Ireland.",
+    "source": "Catholic Saints"
+  },
+    {
+    "id": "Q-020",
+    "category": "Youth & Current Affairs",
+    "subcategory": "Technology",
+    "difficulty": "Medium",
+    "type": "Multiple Choice",
+    "question": "Which company developed the Android operating system?",
+    "options": [
+      "Apple",
+      "Google",
+      "Microsoft",
+      "Samsung"
+    ],
+    "answer": "Google",
+    "explanation": "Android is developed primarily by Google.",
+    "source": "Technology"
+  },
+    {
+    "id": "Q-021",
+    "category": "Catholic Doctrine, Bible & Marian Dogma",
+    "subcategory": "Liturgy",
+    "difficulty": "Extremely Difficult",
+    "type": "Multiple Choice",
+    "question": "Which liturgical book contains the prayers and rubrics for the celebration of Mass?",
+    "options": [
+      "Lectionary",
+      "Roman Missal",
+      "Breviary",
+      "Book of the Gospels"
+    ],
+    "answer": "Roman Missal",
+    "explanation": "The Roman Missal contains the official texts and instructions for Mass.",
+    "source": "Catholic Liturgy"
+  },
+    {
+    "id": "Q-022",
+    "category": "Catholic Doctrine, Bible & Marian Dogma",
+    "subcategory": "Church History",
+    "difficulty": "Extremely Difficult",
+    "type": "Multiple Choice",
+    "question": "Which pope issued the encyclical Rerum Novarum?",
+    "options": [
+      "Pope Leo XIII",
+      "Pope Pius X",
+      "Pope Benedict XV",
+      "Pope Pius XI"
+    ],
+    "answer": "Pope Leo XIII",
+    "explanation": "Rerum Novarum, issued in 1891, addressed workers' rights and social justice.",
+    "source": "Catholic Social Teaching"
+  },
+    {
+    "id": "Q-023",
+    "category": "Catholic Doctrine, Bible & Marian Dogma",
+    "subcategory": "Bible",
+    "difficulty": "Hard",
+    "type": "Multiple Choice",
+    "question": "Which king succeeded David as ruler of Israel?",
+    "options": [
+      "Saul",
+      "Solomon",
+      "Rehoboam",
+      "Absalom"
+    ],
+    "answer": "Solomon",
+    "explanation": "Solomon, son of David, succeeded him as king of Israel.",
+    "source": "1 Kings"
+  },
+    {
+    "id": "Q-024",
+    "category": "General Knowledge",
+    "subcategory": "Science",
+    "difficulty": "Medium",
+    "type": "Multiple Choice",
+    "question": "What is the chemical symbol for gold?",
+    "options": [
+      "Au",
+      "Ag",
+      "Fe",
+      "Pb"
+    ],
+    "answer": "Au",
+    "explanation": "The chemical symbol for gold is Au, derived from its Latin name 'Aurum'.",
+    "source": "Chemistry"
+  },
+    {
+    "id": "Q-025",
+    "category": "Youth & Current Affairs",
+    "subcategory": "Sports",
+    "difficulty": "Medium",
+    "type": "Multiple Choice",
+    "question": "Which country hosted the 2016 Summer Olympics?",
+    "options": [
+      "China",
+      "Brazil",
+      "United Kingdom",
+      "Russia"
+    ],
+    "answer": "Brazil",
+    "explanation": "The 2016 Summer Olympics were held in Rio de Janeiro, Brazil.",
+    "source": "Olympics"
+  },
+    {
+    "id": "Q-026",
+    "category": "Catholic Doctrine, Bible & Marian Dogma",
+    "subcategory": "Marian Dogmas",
+    "difficulty": "Hard",
+    "type": "Multiple Choice",
+    "question": "Which Marian dogma was defined in 1950 by Pope Pius XII?",
+    "options": [
+      "The Immaculate Conception",
+      "The Assumption of Mary",
+      "Mary as Theotokos",
+      "The Perpetual Virginity of Mary"
+    ],
+    "answer": "The Assumption of Mary",
+    "explanation": "Pope Pius XII defined the dogma of the Assumption of Mary in 1950.",
+    "source": "Catholic Marian Dogma"
+  },
+    {
+    "id": "Q-027",
+    "category": "General Knowledge",
+    "subcategory": "Geography",
+    "difficulty": "Medium",
+    "type": "Multiple Choice",
+    "question": "Which country has the largest land area in the world?",
+    "options": [
+      "United States",
+      "China",
+      "Russia",
+      "Canada"
+    ],
+    "answer": "Russia",
+    "explanation": "Russia is the largest country in the world by land area.",
+    "source": "Geography"
+  },
+    {
+    "id": "Q-028",
+    "category": "Youth & Current Affairs",
+    "subcategory": "Entertainment",
+    "difficulty": "Medium",
+    "type": "Multiple Choice",
+    "question": "Which movie won the Academy Award for Best Picture in 2020?",
+    "options": [
+      "1917",
+      "Joker",
+      "Parasite",
+      "Once Upon a Time in Hollywood"
+    ],
+    "answer": "Parasite",
+    "explanation": "'Parasite' made history as the first non-English language film to win Best Picture.",
+    "source": "Academy Awards"
+  },
+    {
+    "id": "Q-029",
+    "category": "Catholic Doctrine, Bible & Marian Dogma",
+    "subcategory": "Sacraments",
+    "difficulty": "Hard",
+    "type": "Multiple Choice",
+    "question": "Which sacrament is considered the 'sacrament of initiation' in the Catholic Church?",
+    "options": [
+      "Baptism",
+      "Eucharist",
+      "Confirmation",
+      "Reconciliation"
+    ],
+    "answer": "Baptism",
+    "explanation": "Baptism is the first sacrament of initiation, marking entry into the Christian life.",
+    "source": "Catholic Sacraments"
+  },
+    {
+    "id": "Q-030",
+    "category": "General Knowledge",
+    "subcategory": "Literature",
+    "difficulty": "Medium",
+    "type": "Multiple Choice",
+    "question": "Who is the author of 'The Great Gatsby'?",
+    "options": [
+      "Ernest Hemingway",
+      "F. Scott Fitzgerald",
+      "John Steinbeck",
+      "William Faulkner"
+    ],
+    "answer": "F. Scott Fitzgerald",
+    "explanation": "'The Great Gatsby' is a novel written by F. Scott Fitzgerald, published in 1925.",
+    "source": "Literature"
+  },
+    {
+    "id": "Q-031",
+    "category": "Catholic Doctrine, Bible & Marian Dogma",
+    "subcategory": "Papal History",
+    "difficulty": "Hard",
+    "type": "Multiple Choice",
+    "question": "Which pope convened the Second Vatican Council?",
+    "options": [
+      "Pope Pius XII",
+      "Pope John XXIII",
+      "Pope Paul VI",
+      "Pope John Paul II"
+    ],
+    "answer": "Pope John XXIII",
+    "explanation": "Pope John XXIII convened the Second Vatican Council in 1962.",
+    "source": "Catholic Church History"
+  },
+    {
+    "id": "Q-032",
+    "category": "Youth & Current Affairs",
+    "subcategory": "Politics",
+    "difficulty": "Medium",
+    "type": "Multiple Choice",
+    "question": "Who is the current President of the United States?",
+    "options": [
+      "Joe Biden",
+      "Donald Trump",
+      "Barack Obama",
+      "George W. Bush"
+    ],
+    "answer": "Joe Biden",
+    "explanation": "Joe Biden was inaugurated as the 46th President of the United States on January 20, 2021.",
+    "source": "Current Affairs"
+  },
+   {
+    "id": "Q-033",
+    "category": "Youth & Current Affairs",
+    "subcategory": "International Affairs",
+    "difficulty": "Medium",
+    "type": "Multiple Choice",
+    "question": "What is the official currency used in the United Kingdom?",
+    "options": [
+      "Euro",
+      "Dollar",
+      "Pound Sterling",
+      "Franc"
+    ],
+    "answer": "Pound Sterling",
+    "explanation": "The United Kingdom uses the Pound Sterling as its currency.",
+    "source": "Current Affairs"
+  },
+    {
+    "id": "Q-034",
+    "category": "Catholic Doctrine, Bible & Marian Dogma",
+    "subcategory": "Saints",
+    "difficulty": "Medium",
+    "type": "Multiple Choice",
+    "question": "Which saint is associated with preaching to birds and love for nature?",
+    "options": [
+      "St. Benedict",
+      "St. Francis of Assisi",
+      "St. Dominic",
+      "St. Anthony of Padua"
+    ],
+    "answer": "St. Francis of Assisi",
+    "explanation": "St. Francis is widely known for his simplicity and love for creation.",
+    "source": "Catholic Saints"
+  },
+    {
+    "id": "Q-035",
+    "category": "Catholic Doctrine, Bible & Marian Dogma",
+    "subcategory": "Saints",
+    "difficulty": "Hard",
+    "type": "Multiple Choice",
+    "question": "Which saint translated the Bible into Latin in the work known as the Vulgate?",
+    "options": [
+      "St. Ambrose",
+      "St. Jerome",
+      "St. Augustine",
+      "St. Gregory the Great"
+    ],
+    "answer": "St. Jerome",
+    "explanation": "St. Jerome translated the Scriptures into Latin, producing the Vulgate.",
+    "source": "Church History"
+  },
+    {
+    "id": "Q-036",
+    "category": "Social, Educational & General Knowledge",
+    "subcategory": "History",
+    "difficulty": "Hard",
+    "type": "Multiple Choice",
+    "question": "Which treaty formally ended World War I?",
+    "options": [
+      "Treaty of Paris",
+      "Treaty of Versailles",
+      "Treaty of Utrecht",
+      "Treaty of Ghent"
+    ],
+    "answer": "Treaty of Versailles",
+    "explanation": "The Treaty of Versailles was signed in 1919.",
+    "source": "World History"
+  },
+    {
+    "id": "Q-037",
+    "category": "Catholic Doctrine, Bible & Marian Dogma",
+    "subcategory": "Marian Dogma",
+    "difficulty": "Extremely Difficult",
+    "type": "Multiple Choice",
+    "question": "Which pope solemnly defined the dogma of the Assumption of Mary in 1950?",
+    "options": [
+      "Pope Pius XI",
+      "Pope Pius XII",
+      "Pope John XXIII",
+      "Pope Benedict XV"
+    ],
+    "answer": "Pope Pius XII",
+    "explanation": "Pope Pius XII proclaimed the Assumption in Munificentissimus Deus.",
+    "source": "Catholic Doctrine"
+  },
+    {
+    "id": "Q-038",
+    "category": "Youth & Current Affairs",
+    "subcategory": "Nigerian Current Affairs",
+    "difficulty": "Hard",
+    "type": "Multiple Choice",
+    "question": "What is the official name of Nigeria's national legislature?",
+    "options": [
+      "National Assembly",
+      "Federal Parliament",
+      "House of Federation",
+      "Supreme Council"
+    ],
+    "answer": "National Assembly",
+    "explanation": "Nigeria's bicameral legislature is officially called the National Assembly.",
+    "source": "Nigerian Government"
+  },
+    {
+    "id": "Q-039",
+    "category": "Catholic Doctrine, Bible & Marian Dogma",
+    "subcategory": "Doctrine",
+    "difficulty": "Hard",
+    "type": "Multiple Choice",
+    "question": "Which sacrament is administered by a bishop through the laying on of hands and anointing with chrism?",
+    "options": [
+      "Baptism",
+      "Confirmation",
+      "Holy Orders",
+      "Anointing of the Sick"
+    ],
+    "answer": "Confirmation",
+    "explanation": "Confirmation strengthens the grace of Baptism through the gifts of the Holy Spirit.",
+    "source": "Catechism of the Catholic Church"
+  },
+    {
+    "id": "Q-040",
+    "category": "Social, Educational & General Knowledge",
+    "subcategory": "Science",
+    "difficulty": "Medium",
+    "type": "Multiple Choice",
+    "question": "Which planet is known as the Red Planet?",
+    "options": [
+      "Venus",
+      "Mars",
+      "Jupiter",
+      "Mercury"
+    ],
+    "answer": "Mars",
+    "explanation": "Mars appears reddish because of iron oxide on its surface.",
+    "source": "Astronomy"
+  },
+  {
+    "id": "Q-041",
+    "category": "Catholic Doctrine, Bible & Marian Dogma",
+    "subcategory": "Saints",
+    "difficulty": "Medium",
+    "type": "Multiple Choice",
+    "question": "Who is the patron saint of Ireland?",
+    "options": [
+      "St. Benedict",
+      "St. Patrick",
+      "St. Francis",
+      "St. Dominic"
+    ],
+    "answer": "St. Patrick",
+    "explanation": "St. Patrick is recognized as the patron saint of Ireland.",
+    "source": "Catholic Saints"
+  },
+  {
+    "id": "Q-042",
+    "category": "Youth & Current Affairs",
+    "subcategory": "Sports",
+    "difficulty": "Medium",
+    "type": "Multiple Choice",
+    "question": "How many players are on the field for one football team during a standard soccer match?",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "answer": "11",
+    "explanation": "Each soccer team fields 11 players including the goalkeeper.",
+    "source": "Sports"
+  },
+  {
+    "id": "Q-043",
+    "category": "Social, Educational & General Knowledge",
+    "subcategory": "History",
+    "difficulty": "Medium",
+    "type": "Multiple Choice",
+    "question": "Who was the first President of the United States?",
+    "options": [
+      "Thomas Jefferson",
+      "George Washington",
+      "Abraham Lincoln",
+      "John Adams"
+    ],
+    "answer": "George Washington",
+    "explanation": "George Washington served as the first U.S. President from 1789 to 1797.",
+    "source": "History"
+  },
+  {
+    "id": "Q-044",
+    "category": "Catholic Doctrine, Bible & Marian Dogma",
+    "subcategory": "Liturgy",
+    "difficulty": "Medium",
+    "type": "Multiple Choice",
+    "question": "What color vestments are commonly worn during Ordinary Time?",
+    "options": [
+      "Purple",
+      "White",
+      "Green",
+      "Red"
+    ],
+    "answer": "Green",
+    "explanation": "Green is the liturgical color used during Ordinary Time.",
+    "source": "Catholic Liturgy"
+  },
+  {
+    "id": "Q-045",
+    "category": "Youth & Current Affairs",
+    "subcategory": "International Organizations",
+    "difficulty": "Medium",
+    "type": "Multiple Choice",
+    "question": "What does WHO stand for?",
+    "options": [
+      "World Health Organization",
+      "World Humanitarian Office",
+      "Western Health Organization",
+      "World Heritage Office"
+    ],
+    "answer": "World Health Organization",
+    "explanation": "WHO is the United Nations agency responsible for international public health.",
+    "source": "International Organizations"
+  },
+  {
+    "id": "Q-046",
+    "category": "Catholic Doctrine, Bible & Marian Dogma",
+    "subcategory": "Bible",
+    "difficulty": "Medium",
+    "type": "Multiple Choice",
+    "question": "Who led the Israelites out of Egypt?",
+    "options": [
+      "Joshua",
+      "Moses",
+      "Aaron",
+      "Samuel"
+    ],
+    "answer": "Moses",
+    "explanation": "Moses led the Israelites out of Egyptian slavery during the Exodus.",
+    "source": "Exodus"
+  },
+  {
+    "id": "Q-047",
+    "category": "Social, Educational & General Knowledge",
+    "subcategory": "Science",
+    "difficulty": "Medium",
+    "type": "Multiple Choice",
+    "question": "What gas do plants absorb from the atmosphere during photosynthesis?",
+    "options": [
+      "Oxygen",
+      "Hydrogen",
+      "Carbon Dioxide",
+      "Nitrogen"
+    ],
+    "answer": "Carbon Dioxide",
+    "explanation": "Plants absorb carbon dioxide and release oxygen during photosynthesis.",
+    "source": "Biology"
+  },
+  {
+    "id": "Q-048",
+    "category": "Youth & Current Affairs",
+    "subcategory": "Sports",
+    "difficulty": "Medium",
+    "type": "Multiple Choice",
+    "question": "Which country won the 2022 FIFA World Cup?",
+    "options": [
+      "France",
+      "Argentina",
+      "Brazil",
+      "Germany"
+    ],
+    "answer": "Argentina",
+    "explanation": "Argentina won the 2022 FIFA World Cup in Qatar.",
+    "source": "Sports"
+  },
+  {
+    "id": "Q-049",
+    "category": "Catholic Doctrine, Bible & Marian Dogma",
+    "subcategory": "Saints",
+    "difficulty": "Medium",
+    "type": "Multiple Choice",
+    "question": "Which saint is associated with preaching to birds and love for nature?",
+    "options": [
+      "St. Benedict",
+      "St. Francis of Assisi",
+      "St. Dominic",
+      "St. Anthony of Padua"
+    ],
+    "answer": "St. Francis of Assisi",
+    "explanation": "St. Francis is widely known for his simplicity and love for creation.",
+    "source": "Catholic Saints"
+  },
+  {
+    "id": "Q-050",
+    "category": "Social, Educational & General Knowledge",
+    "subcategory": "Mathematics",
+    "difficulty": "Medium",
+    "type": "Multiple Choice",
+    "question": "What is 12 multiplied by 8?",
+    "options": [
+      "88",
+      "92",
+      "96",
+      "108"
+    ],
+    "answer": "96",
+    "explanation": "12 × 8 equals 96.",
+    "source": "Mathematics"
+  },
+  {
+    "id": "Q-051",
+    "category": "Catholic Doctrine, Bible & Marian Dogma",
+    "subcategory": "Doctrine",
+    "difficulty": "Medium",
+    "type": "Multiple Choice",
+    "question": "Which sacrament is commonly called the Holy Eucharist?",
+    "options": [
+      "Baptism",
+      "Confirmation",
+      "Holy Communion",
+      "Holy Orders"
+    ],
+    "answer": "Holy Communion",
+    "explanation": "The Eucharist is also commonly referred to as Holy Communion.",
+    "source": "Catechism of the Catholic Church"
+  },
+  {
+    "id": "Q-052",
+    "category": "Youth & Current Affairs",
+    "subcategory": "Technology",
+    "difficulty": "Medium",
+    "type": "Multiple Choice",
+    "question": "Which device is primarily used to connect a computer to the internet wirelessly?",
+    "options": [
+      "Printer",
+      "Scanner",
+      "Router",
+      "Projector"
+    ],
+    "answer": "Router",
+    "explanation": "Routers distribute internet connections to devices wirelessly.",
+    "source": "Technology"
+  },
+  {
+    "id": "Q-053",
+    "category": "Social, Educational & General Knowledge",
+    "subcategory": "Geography",
+    "difficulty": "Medium",
+    "type": "Multiple Choice",
+    "question": "Which continent is Egypt located in?",
+    "options": [
+      "Asia",
+      "Europe",
+      "Africa",
+      "South America"
+    ],
+    "answer": "Africa",
+    "explanation": "Egypt is located in the northeastern part of Africa.",
+    "source": "Geography"
+  },
+  {
+    "id": "Q-054",
+    "category": "Catholic Doctrine, Bible & Marian Dogma",
+    "subcategory": "Bible",
+    "difficulty": "Medium",
+    "type": "Multiple Choice",
+    "question": "How many disciples did Jesus choose?",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "answer": "12",
+    "explanation": "Jesus chose twelve apostles to follow Him closely.",
+    "source": "Gospels"
+  },
+  {
+    "id": "Q-055",
+    "category": "Youth & Current Affairs",
+    "subcategory": "International Affairs",
+    "difficulty": "Medium",
+    "type": "Multiple Choice",
+    "question": "What is the official currency used in the United Kingdom?",
+    "options": [
+      "Euro",
+      "Dollar",
+      "Pound Sterling",
+      "Franc"
+    ],
+    "answer": "Pound Sterling",
+    "explanation": "The United Kingdom uses the Pound Sterling as its currency.",
+    "source": "Current Affairs"
+  },
+  {
+    "id": "Q-056",
+    "category": "Youth & Current Affairs",
+    "subcategory": "Nigerian Politics",
+    "difficulty": "Hard",
+    "type": "Multiple Choice",
+    "question": "Which Nigerian constitution officially introduced the presidential system of government?",
+    "options": [
+      "1960 Constitution",
+      "1963 Constitution",
+      "1979 Constitution",
+      "1999 Constitution"
+    ],
+    "answer": "1979 Constitution",
+    "explanation": "The 1979 Constitution replaced the parliamentary system with the presidential system.",
+    "source": "Nigerian Government"
+  },
+  {
+    "id": "Q-057",
+    "category": "Social, Educational & General Knowledge",
+    "subcategory": "Nigerian Geography",
+    "difficulty": "Hard",
+    "type": "Multiple Choice",
+    "question": "Which Nigerian state is known as the 'Centre of Excellence'?",
+    "options": [
+      "Rivers",
+      "Lagos",
+      "Kano",
+      "Oyo"
+    ],
+    "answer": "Lagos",
+    "explanation": "Lagos State is officially nicknamed the Centre of Excellence.",
+    "source": "Nigerian Geography"
+  },
+  {
+    "id": "Q-058",
+    "category": "Catholic Doctrine, Bible & Marian Dogma",
+    "subcategory": "Catholicism in Nigeria",
+    "difficulty": "Hard",
+    "type": "Multiple Choice",
+    "question": "Which Catholic archdiocese is regarded as the first ecclesiastical province established in Nigeria?",
+    "options": [
+      "Archdiocese of Abuja",
+      "Archdiocese of Lagos",
+      "Archdiocese of Onitsha",
+      "Archdiocese of Kaduna"
+    ],
+    "answer": "Archdiocese of Lagos",
+    "explanation": "The Archdiocese of Lagos became one of the earliest and most influential ecclesiastical provinces in Nigeria.",
+    "source": "Catholic Church in Nigeria"
+  },
+  {
+    "id": "Q-059",
+    "category": "Youth & Current Affairs",
+    "subcategory": "Nigerian Economy",
+    "difficulty": "Hard",
+    "type": "Multiple Choice",
+    "question": "Which Nigerian institution is responsible for issuing the national currency?",
+    "options": [
+      "Ministry of Finance",
+      "Central Bank of Nigeria",
+      "Nigerian Deposit Insurance Corporation",
+      "Bankers Committee"
+    ],
+    "answer": "Central Bank of Nigeria",
+    "explanation": "The Central Bank of Nigeria is the apex monetary authority in Nigeria.",
+    "source": "Economics"
+  },
+  {
+    "id": "Q-060",
+    "category": "Social, Educational & General Knowledge",
+    "subcategory": "Nigerian History",
+    "difficulty": "Hard",
+    "type": "Multiple Choice",
+    "question": "Who became Nigeria's first indigenous Governor-General after independence in 1960?",
+    "options": [
+      "Nnamdi Azikiwe",
+      "Tafawa Balewa",
+      "Obafemi Awolowo",
+      "Yakubu Gowon"
+    ],
+    "answer": "Nnamdi Azikiwe",
+    "explanation": "Dr. Nnamdi Azikiwe became Nigeria's first indigenous Governor-General in 1960.",
+    "source": "Nigerian History"
+  },
+  {
+    "id": "Q-061",
+    "category": "Catholic Doctrine, Bible & Marian Dogma",
+    "subcategory": "Bible",
+    "difficulty": "Hard",
+    "type": "Multiple Choice",
+    "question": "Which Gospel begins with the words, 'In the beginning was the Word'?",
+    "options": [
+      "Matthew",
+      "Mark",
+      "Luke",
+      "John"
+    ],
+    "answer": "John",
+    "explanation": "John 1:1 opens with the theological prologue about the Word.",
+    "source": "RSV-CE Bible"
+  },
+  {
+    "id": "Q-062",
+    "category": "Youth & Current Affairs",
+    "subcategory": "Nigerian Education",
+    "difficulty": "Hard",
+    "type": "Multiple Choice",
+    "question": "Which university is popularly known by the slogan 'For Learning and Culture'?",
+    "options": [
+      "University of Lagos",
+      "University of Nigeria",
+      "Obafemi Awolowo University",
+      "Ahmadu Bello University"
+    ],
+    "answer": "University of Nigeria",
+    "explanation": "The University of Nigeria, Nsukka uses the motto 'To Restore the Dignity of Man' and is associated with learning and culture traditions.",
+    "source": "Nigerian Universities"
+  },
+    {
+    "id": "Q-063",
+    "category": "Youth & Current Affairs",
+    "subcategory": "African Affairs",
+    "difficulty": "Hard",
+    "type": "Multiple Choice",
+    "question": "Which country became the newest member of BRICS in the 2024 expansion phase?",
+    "options": [
+      "Nigeria",
+      "Egypt",
+      "Kenya",
+      "Morocco"
+    ],
+    "answer": "Egypt",
+    "explanation": "Egypt joined BRICS during the expansion process announced for 2024.",
+    "source": "International Affairs"
+  }
+,
+  {
+    "id": "Q-064",
+    "category": "Catholic Doctrine, Bible & Marian Dogma",
+    "subcategory": "Bible",
+    "difficulty": "Hard",
+    "type": "Multiple Choice",
+    "question": "Which Old Testament prophet confronted King David after his sin with Bathsheba?",
+    "options": [
+      "Elijah",
+      "Nathan",
+      "Samuel",
+      "Gad"
+    ],
+    "answer": "Nathan",
+    "explanation": "Nathan rebuked David through the parable of the rich man and the ewe lamb in 2 Samuel 12.",
+    "source": "RSV-CE Bible"
+  },
+  {
+    "id": "Q-065",
+    "category": "Social, Educational & General Knowledge",
+    "subcategory": "Science",
+    "difficulty": "Extremely Difficult",
+    "type": "Short Answer",
+    "question": "What is the SI unit of electric capacitance?",
+    "options": [],
+    "answer": "Farad",
+    "explanation": "Capacitance is measured in farads, named after Michael Faraday.",
+    "source": "Physics"
+  },
+  {
+    "id": "Q-066",
+    "category": "Youth & Current Affairs",
+    "subcategory": "Global Politics",
+    "difficulty": "Hard",
+    "type": "Multiple Choice",
+    "question": "Which city hosts the headquarters of NATO?",
+    "options": [
+      "Geneva",
+      "Brussels",
+      "Vienna",
+      "The Hague"
+    ],
+    "answer": "Brussels",
+    "explanation": "NATO headquarters is located in Brussels, Belgium.",
+    "source": "International Relations"
+  },
+  {
+    "id": "Q-067",
+    "category": "Catholic Doctrine, Bible & Marian Dogma",
+    "subcategory": "Church History",
+    "difficulty": "Extremely Difficult",
+    "type": "Multiple Choice",
+    "question": "Which pope initiated the Second Vatican Council?",
+    "options": [
+      "Pope Pius XII",
+      "Pope Paul VI",
+      "Pope John XXIII",
+      "Pope John Paul I"
+    ],
+    "answer": "Pope John XXIII",
+    "explanation": "Pope John XXIII convened the Second Vatican Council in 1962.",
+    "source": "Church History"
+  },
+  {
+    "id": "Q-068",
+    "category": "Social, Educational & General Knowledge",
+    "subcategory": "Geography",
+    "difficulty": "Hard",
+    "type": "Multiple Choice",
+    "question": "Which desert is the largest hot desert in the world?",
+    "options": [
+      "Kalahari Desert",
+      "Arabian Desert",
+      "Gobi Desert",
+      "Sahara Desert"
+    ],
+    "answer": "Sahara Desert",
+    "explanation": "The Sahara is the world's largest hot desert, covering much of North Africa.",
+    "source": "Geography"
+  },
+  {
+    "id": "Q-069",
+    "category": "Catholic Doctrine, Bible & Marian Dogma",
+    "subcategory": "Saints",
+    "difficulty": "Hard",
+    "type": "Short Answer",
+    "question": "Which saint founded the Society of Jesus?",
+    "options": [],
+    "answer": "St. Ignatius of Loyola",
+    "explanation": "St. Ignatius founded the Jesuit order in the 16th century.",
+    "source": "Catholic History"
+  },
+  {
+    "id": "Q-070",
+    "category": "Youth & Current Affairs",
+    "subcategory": "Technology",
+    "difficulty": "Medium",
+    "type": "True/False",
+    "question": "Blockchain technology was first popularized through Bitcoin.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True",
+    "explanation": "Bitcoin introduced blockchain technology to mainstream awareness.",
+    "source": "Technology"
+  },
+  {
+    "id": "Q-071",
+    "category": "Catholic Doctrine, Bible & Marian Dogma",
+    "subcategory": "Liturgy",
+    "difficulty": "Hard",
+    "type": "Multiple Choice",
+    "question": "What is the liturgical season immediately before Easter called?",
+    "options": [
+      "Advent",
+      "Ordinary Time",
+      "Lent",
+      "Pentecost"
+    ],
+    "answer": "Lent",
+    "explanation": "Lent is the penitential season leading up to Easter.",
+    "source": "Roman Catholic Liturgy"
+  },
+    {
+    "id": "Q-072",
+    "category": "Catholic Doctrine, Bible & Marian Dogma",
+    "subcategory": "Saints",
+    "difficulty": "Hard",
+    "type": "Multiple Choice",
+    "question": "Which saint is known as the 'Angelic Doctor'?",
+    "options": [
+      "St. Bonaventure",
+      "St. Thomas Aquinas",
+      "St. Anselm",
+      "St. Gregory the Great"
+    ],
+    "answer": "St. Thomas Aquinas",
+    "explanation": "St. Thomas Aquinas earned the title Doctor Angelicus for his theological brilliance.",
+    "source": "Catholic Theology"
+  },
+  {
+    "id": "Q-073",
+    "category": "Social, Educational & General Knowledge",
+    "subcategory": "Literature",
+    "difficulty": "Hard",
+    "type": "Short Answer",
+    "question": "Who wrote the epic poem 'Paradise Lost'?",
+    "options": [],
+    "answer": "John Milton",
+    "explanation": "Paradise Lost is a 17th-century epic poem by John Milton.",
+    "source": "English Literature"
+  },
+  {
+    "id": "Q-074",
+    "category": "Catholic Doctrine, Bible & Marian Dogma",
+    "subcategory": "Bible",
+    "difficulty": "Hard",
+    "type": "Quote Completion",
+    "question": "Complete the verse: 'For now we see in a mirror dimly, but then...'",
+    "options": [],
+    "answer": "face to face",
+    "explanation": "The phrase appears in 1 Corinthians 13:12.",
+    "source": "RSV-CE Bible"
+  },
+  {
+    "id": "Q-075",
+    "category": "Youth & Current Affairs",
+    "subcategory": "Economics",
+    "difficulty": "Extremely Difficult",
+    "type": "Assertion-Reason",
+    "question": "Assertion: Inflation reduces purchasing power. Reason: Inflation causes the value of money to decline relative to goods and services.",
+    "options": [
+      "Both are true and the reason correctly explains the assertion",
+      "Both are true but the reason does not explain the assertion",
+      "Assertion is true but reason is false",
+      "Assertion is false but reason is true"
+    ],
+    "answer": "Both are true and the reason correctly explains the assertion",
+    "explanation": "Inflation decreases the purchasing power of money because prices rise over time.",
+    "source": "Economics"
+  },
+  {
+    "id": "Q-076",
+    "category": "Catholic Doctrine, Bible & Marian Dogma",
+    "subcategory": "Ecumenical Councils",
+    "difficulty": "Extremely Difficult",
+    "type": "Multiple Choice",
+    "question": "Which ecumenical council defined papal infallibility?",
+    "options": [
+      "Council of Trent",
+      "Second Vatican Council",
+      "First Vatican Council",
+      "Council of Nicaea"
+    ],
+    "answer": "First Vatican Council",
+    "explanation": "The doctrine of papal infallibility was formally defined in 1870 at Vatican I.",
+    "source": "Church History"
+  },
+  {
+    "id": "Q-077",
+    "category": "Social, Educational & General Knowledge",
+    "subcategory": "Mathematics",
+    "difficulty": "Hard",
+    "type": "Short Answer",
+    "question": "What is the value of pi correct to two decimal places?",
+    "options": [],
+    "answer": "3.14",
+    "explanation": "Pi rounded to two decimal places is 3.14.",
+    "source": "Mathematics"
+  },
+  {
+    "id": "Q-078",
+    "category": "Catholic Doctrine, Bible & Marian Dogma",
+    "subcategory": "Marian Apparitions",
+    "difficulty": "Hard",
+    "type": "Multiple Choice",
+    "question": "In which country did the apparitions of Our Lady of Fatima occur?",
+    "options": [
+      "Spain",
+      "Italy",
+      "Portugal",
+      "France"
+    ],
+    "answer": "Portugal",
+    "explanation": "The Fatima apparitions occurred in Portugal in 1917.",
+    "source": "Catholic History"
   }
 ]
