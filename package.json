@@ -1,7 +1,6 @@
 {
   "name": "catholic-quiz-app",
   "private": true,
-  "homepage": "https://Komans-Hub.github.io/catholic-quiz-app",
   "version": "0.0.0",
   "type": "module",
   "scripts": {
@@ -9,10 +8,7 @@
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "serve-questions": "node server/index.cjs",
-     "predeploy": "npm run build",
-  "deploy": "gh-pages -d dist"
-
+    "serve-questions": "node server/index.cjs"
   },
   "dependencies": {
     "clsx": "^2.1.1",
