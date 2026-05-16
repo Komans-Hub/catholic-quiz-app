@@ -30,6 +30,71 @@ function sample(array, n) {
   return copy.slice(0, n);
 }
 
+function sampleWithPadding(array, n) {
+  if (!Array.isArray(array) || array.length === 0) return [];
+  // If enough items, sample without replacement
+  if (array.length >= n) return sample(array, n);
+  // Otherwise, take all shuffled items and pad by sampling with replacement
+  const picked = sample(array, array.length);
+  while (picked.length < n) {
+    const idx = Math.floor(Math.random() * array.length);
+    picked.push(array[idx]);
+  }
+  // Final shuffle to mix duplicates
+  for (let i = picked.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [picked[i], picked[j]] = [picked[j], picked[i]];
+  }
+  return picked;
+}
+
+// Simple string -> uint32 hash
+function hashStringToSeed(str) {
+  let h = 2166136261 >>> 0;
+  for (let i = 0; i < str.length; i++) {
+    h ^= str.charCodeAt(i);
+    h = Math.imul(h, 16777619) >>> 0;
+  }
+  return h >>> 0;
+}
+
+// Mulberry32 PRNG for deterministic sequences
+function mulberry32(seed) {
+  let t = seed >>> 0;
+  return function() {
+    t += 0x6D2B79F5;
+    let r = Math.imul(t ^ (t >>> 15), t | 1);
+    r ^= r + Math.imul(r ^ (r >>> 7), r | 61);
+    return ((r ^ (r >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+// Shuffle with optional RNG and rounds
+function shuffleInPlace(arr, rng = Math.random, rounds = 1) {
+  for (let r = 0; r < Math.max(1, rounds); r++) {
+    for (let i = arr.length - 1; i > 0; i--) {
+      const j = Math.floor(rng() * (i + 1));
+      [arr[i], arr[j]] = [arr[j], arr[i]];
+    }
+  }
+}
+
+// Replace sample and sampleWithPadding usages to accept rng and rounds
+function sampleWithOptions(array, n, rng = Math.random, rounds = 1) {
+  if (!Array.isArray(array) || array.length === 0) return [];
+  const copy = [...array];
+  shuffleInPlace(copy, rng, rounds);
+  if (copy.length >= n) return copy.slice(0, n);
+  // pad with replacement using rng
+  const picked = [...copy];
+  while (picked.length < n) {
+    const idx = Math.floor(rng() * array.length);
+    picked.push(array[idx]);
+  }
+  shuffleInPlace(picked, rng, rounds);
+  return picked;
+}
+
 app.get('/questions', (req, res) => {
   const { category, topic, difficulty, limit } = req.query;
   const bank = readBank();
@@ -38,7 +103,14 @@ app.get('/questions', (req, res) => {
   if (category) pool = pool.filter((q) => q.category === category);
   if (topic) pool = pool.filter((q) => q.topic === topic);
   if (difficulty && difficulty !== 'Mixed') pool = pool.filter((q) => (q.difficulty || '').toLowerCase() === difficulty.toLowerCase());
-  const n = parseInt(limit, 10) || 5;
+  const n = parseInt(limit, 10) || 10;
+  const rounds = Math.max(1, parseInt(req.query.shuffleRounds, 10) || 1);
+  const seedParam = req.query.seed;
+  let rng = Math.random;
+  if (typeof seedParam !== 'undefined') {
+    const seed = hashStringToSeed(String(seedParam));
+    rng = mulberry32(seed);
+  }
 
   // Fallback stages for sampling
   if (pool.length < n) {
@@ -64,8 +136,8 @@ app.get('/questions', (req, res) => {
     return res.json({ items, total, page: p, pageSize: ps });
   }
 
-  // Otherwise do sampling
-  const picked = sample(pool, Math.min(n, pool.length));
+  // Otherwise do sampling (pad to requested n with repeats if necessary)
+  const picked = sampleWithOptions(pool, n, rng, rounds);
   return res.json({ items: picked, total: pool.length, page: 1, pageSize: picked.length });
 });
 

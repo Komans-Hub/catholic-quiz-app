@@ -30,14 +30,6 @@ export default function CatholicQuizBot() {
   const topicsCacheRef = useRef({});
   const TOPICS_CACHE_TTL_MS = 1000 * 60 * 5; // 5 minutes
   const [serverPickedDrillTopic, setServerPickedDrillTopic] = useState(null);
-  const [cacheClearedAt, setCacheClearedAt] = useState(null);
-
-  const clearTopicsCache = useCallback(() => {
-    topicsCacheRef.current = {};
-    setServerPickedDrillTopic(null);
-    setCacheClearedAt(Date.now());
-    setTimeout(() => setCacheClearedAt(null), 3000);
-  }, []);
 
   const computeWeakTopics = useCallback((topicStats) => {
     return Object.entries(topicStats)
@@ -89,13 +81,15 @@ export default function CatholicQuizBot() {
         if (catId) params.set('category', catId);
         if (targetTopic) params.set('topic', targetTopic);
         if (diff && diff !== 'Mixed') params.set('difficulty', diff);
-        params.set('limit', '5');
+        params.set('limit', '10');
 
         const res = await fetch(`http://localhost:4000/questions?${params.toString()}`);
         if (res.ok) {
           const body = await res.json();
           if (Array.isArray(body) && body.length > 0) {
             selected = body;
+          } else if (body && Array.isArray(body.items) && body.items.length > 0) {
+            selected = body.items;
           }
         }
       } catch (netErr) {
@@ -112,17 +106,17 @@ export default function CatholicQuizBot() {
         let pool = bank.filter((q) => q.category === catId);
         if (targetTopic) pool = pool.filter((q) => q.topic === targetTopic);
         if (diff && diff !== 'Mixed') pool = pool.filter((q) => (q.difficulty || '').toLowerCase() === diff.toLowerCase());
-        if (pool.length < 5) {
+        if (pool.length < 10) {
           let relaxed = bank.filter((q) => q.category === catId);
           if (targetTopic) {
             const topicPool = relaxed.filter((q) => q.topic === targetTopic);
-            if (topicPool.length >= 5) relaxed = topicPool;
+            if (topicPool.length >= 10) relaxed = topicPool;
           }
-          if (relaxed.length >= 5) pool = relaxed;
+          if (relaxed.length >= 10) pool = relaxed;
         }
         if (pool.length === 0) pool = bank;
         const shuffled = [...pool].sort(() => 0.5 - Math.random());
-        selected = shuffled.slice(0, Math.min(5, shuffled.length));
+        selected = shuffled.slice(0, Math.min(10, shuffled.length));
       }
 
       totalQuestionsRef.current += (selected || []).length;
@@ -211,20 +205,14 @@ export default function CatholicQuizBot() {
         
         <div style={{ display: "flex", gap: 12, alignItems: "center" }}>
           {overallPct !== null && (
-            <div style={{ textAlign: "center", padding: "8px 16px", background: "var(--color-vatican-blue)", color: "white", borderRadius: 8, boxShadow: "0 4px 12px rgba(0,40,85,0.15)" }}>
+            <div style={{ textAlign: "center", padding: "8px 16px" }} className="badge badge-info">
               <div style={{ fontSize: 18, fontWeight: 700 }}>{overallPct}%</div>
-              <div style={{ fontSize: 10, textTransform: "uppercase", opacity: 0.8 }}>accuracy</div>
+              <div style={{ fontSize: 10, textTransform: "uppercase", opacity: 0.9 }}>accuracy</div>
             </div>
           )}
-          <button onClick={() => setShowStudyPlan(true)} style={{ padding: "10px 16px", borderRadius: 8, border: "1px solid var(--color-vatican-gold)", background: "var(--color-bg-card)", color: "var(--color-vatican-blue)", fontSize: 13, fontWeight: 600, cursor: "pointer", boxShadow: "0 2px 4px rgba(0,0,0,0.05)", transition: "all 0.2s" }}>
+          <button onClick={() => setShowStudyPlan(true)} className="btn-secondary">
             📋 Study Plan
           </button>
-          <button onClick={clearTopicsCache} title="Clear server topic ranking cache" style={{ padding: "8px 12px", borderRadius: 8, border: "1px dashed var(--color-vatican-gold)", background: "transparent", color: "var(--color-vatican-blue)", fontSize: 12, fontWeight: 600, cursor: "pointer" }}>
-            ♻️ Clear Topic Cache
-          </button>
-          {cacheClearedAt && (
-            <div style={{ marginLeft: 8, fontSize: 12, color: "var(--color-vatican-gold)", fontWeight: 600 }}>Cache cleared</div>
-          )}
         </div>
       </div>
 
@@ -237,7 +225,7 @@ export default function CatholicQuizBot() {
 
       {/* Main Container */}
       {/* Main Container */}
-<div className="animate-slide-up" style={{ background: "var(--color-bg-card)", borderRadius: 12, padding: "2.5rem", minHeight: 400, boxShadow: "0 20px 40px -10px rgba(0,0,0,0.15)", border: "1px solid var(--color-border-subtle)", backdropFilter: "blur(10px)" }}>
+<div className="animate-slide-up card-elevated" style={{ background: "var(--color-bg-card)", padding: "2.5rem", minHeight: 400 }}>
 
         {screen === "home" && (
           <div>
@@ -275,10 +263,10 @@ export default function CatholicQuizBot() {
         {loading && cat && <LoadingQuiz cat={cat} />}
 
         {error && (
-          <div style={{ textAlign: "center", padding: "3rem 1rem" }}>
-            <div style={{ fontSize: 14, color: "var(--color-cardinal-red)", marginBottom: 20, fontWeight: 500 }}>{error}</div>
-            <button onClick={() => fetchQuestions(selectedCat, selectedTopic, difficulty)} style={{ padding: "12px 24px", borderRadius: 8, background: "var(--color-cardinal-red)", color: "#fff", border: "none", cursor: "pointer", fontSize: 14, fontWeight: 600 }}>Retry</button>
-          </div>
+            <div style={{ textAlign: "center", padding: "3rem 1rem" }}>
+              <div style={{ fontSize: 14, color: "var(--color-cardinal-red)", marginBottom: 20, fontWeight: 500 }}>{error}</div>
+              <button onClick={() => fetchQuestions(selectedCat, selectedTopic, difficulty)} className="btn-primary">Retry</button>
+            </div>
         )}
 
         {screen === "quiz" && !loading && questions[qIndex] && cat && (
@@ -288,8 +276,8 @@ export default function CatholicQuizBot() {
               <div style={{ fontSize: 13, color: "var(--color-text-muted)", fontStyle: "italic" }}>{selectedTopic === "__drill__" ? "Drill Mode" : selectedTopic}</div>
             </div>
             {selectedTopic === "__drill__" && serverPickedDrillTopic && (
-              <div style={{ textAlign: "center", marginTop: 8, fontSize: 13, color: "var(--color-vatican-gold)", fontWeight: 600 }}>
-                Server-picked topic: {serverPickedDrillTopic}
+              <div style={{ textAlign: "center", marginTop: 8 }}>
+                <span className="badge badge-info">Server-picked: {serverPickedDrillTopic}</span>
               </div>
             )}
             <QuizQuestion
@@ -303,13 +291,10 @@ export default function CatholicQuizBot() {
               streak={streak}
             />
             {answered && (
-  <button
-    className="hover-glow animate-fade-in"
-    onClick={handleNext}
-    style={{ width: "100%", marginTop: 24, padding: "16px", borderRadius: 8, background: "var(--color-vatican-gold)", color: "var(--color-vatican-blue)", border: "none", fontWeight: 700, cursor: "pointer", fontSize: 16, transition: "background 0.2s" }}>
-    {qIndex < questions.length - 1 ? "Next Question →" : "View Final Results"}
-  </button>
-)}
+              <button onClick={handleNext} className="btn-primary" style={{ width: "100%", marginTop: 24 }}>
+                {qIndex < questions.length - 1 ? "Next Question →" : "View Final Results"}
+              </button>
+            )}
           </div>
         )}
 
